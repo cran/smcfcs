@@ -412,7 +412,17 @@ information with:</p>
 <span id="cb4-4"><a href="#cb4-4" tabindex="-1"></a>               <span class="at">smformula =</span> <span class="st">&quot;y~z+x&quot;</span>,</span>
 <span id="cb4-5"><a href="#cb4-5" tabindex="-1"></a>               <span class="at">method =</span> <span class="fu">c</span>(<span class="st">&quot;mlogit&quot;</span>,<span class="st">&quot;&quot;</span>, <span class="st">&quot;&quot;</span>, <span class="st">&quot;&quot;</span>),</span>
 <span id="cb4-6"><a href="#cb4-6" tabindex="-1"></a>               <span class="at">restrictions =</span> restrictions</span>
-<span id="cb4-7"><a href="#cb4-7" tabindex="-1"></a>)</span></code></pre></div>
+<span id="cb4-7"><a href="#cb4-7" tabindex="-1"></a>)</span>
+<span id="cb4-8"><a href="#cb4-8" tabindex="-1"></a><span class="co">#&gt; Outcome variable(s): y</span></span>
+<span id="cb4-9"><a href="#cb4-9" tabindex="-1"></a><span class="co">#&gt; Passive variables:</span></span>
+<span id="cb4-10"><a href="#cb4-10" tabindex="-1"></a><span class="co">#&gt; Partially obs. variables: x</span></span>
+<span id="cb4-11"><a href="#cb4-11" tabindex="-1"></a><span class="co">#&gt; Fully obs. substantive model variables: z</span></span>
+<span id="cb4-12"><a href="#cb4-12" tabindex="-1"></a><span class="co">#&gt; Imputation  1</span></span>
+<span id="cb4-13"><a href="#cb4-13" tabindex="-1"></a><span class="co">#&gt; Imputing:  x  using  z  plus outcome</span></span>
+<span id="cb4-14"><a href="#cb4-14" tabindex="-1"></a><span class="co">#&gt; Imputation  2</span></span>
+<span id="cb4-15"><a href="#cb4-15" tabindex="-1"></a><span class="co">#&gt; Imputation  3</span></span>
+<span id="cb4-16"><a href="#cb4-16" tabindex="-1"></a><span class="co">#&gt; Imputation  4</span></span>
+<span id="cb4-17"><a href="#cb4-17" tabindex="-1"></a><span class="co">#&gt; Imputation  5</span></span></code></pre></div>
 <p>To check that <code>smcfcs</code> has correctly used the partial
 information about the missing values in <code>x</code>, first we check
 the first few rows in the first imputed dataset:</p>
